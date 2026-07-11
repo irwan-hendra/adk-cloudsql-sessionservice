@@ -103,4 +103,3 @@ set -a; source .env; set +a
 uv run query_db.py
 ```
 This script uses standard SQLAlchemy metadata reflection to list all tables (e.g., `sessions`, `events`), print their column types, and dump rows formatted as structured JSON.
-# adk-cloudsql-sessionservice
